@@ -1,0 +1,13 @@
+{
+  "day": 24,
+  "title": "模型对比｜各场景最佳选择🎯",
+  "content": "OpenClaw 支持多个大模型，怎么选最划算？今天给你讲清楚！\n\n📊 常见模型对比：\n\n1️⃣ 日常对话\n推荐：Qwen3.5 / Kimi\n理由：响应快，成本低，够用\n\n2️⃣ 代码编程\n推荐：Qwen-Coder / Claude\n理由：代码理解强，bug 少\n\n3️⃣ 长文档分析\n推荐：Kimi / GLM-4\n理由：上下文窗口大，256K 随便读\n\n4️⃣ 创意写作\n推荐：Qwen-Max / GPT-4\n理由：文采好，有创意\n\n5️⃣ 数据分析\n推荐：Qwen3.5 / DeepSeek\n理由：逻辑强，会算数\n\n💰 成本对比（每 1M tokens）：\n- Qwen3.5: ¥0.002（超便宜！）\n- Kimi: ¥0.01\n- GPT-4: ¥0.12\n- Claude: ¥0.09\n\n🎯 我的建议：\n✅ 日常用 Qwen3.5，性价比之王\n✅ 复杂任务用 Kimi/Qwen-Max\n✅ 代码用 Claude/Qwen-Coder\n✅ 能本地就本地，免费又隐私\n\n🔧 OpenClaw 配置示例：\n```json\n{\n  \"default_model\": \"ollama/qwen2.5-coder:7b\",\n  \"fallback_model\": \"bailian/qwen3.5-plus\"\n}\n```\n\n💡 小技巧：\n- 本地模型优先（免费！）\n- 复杂任务切云端\n- 批量任务选便宜的\n- 关键任务用最好的\n\n📈 我的配置：\n- 本地：Qwen2.5-Coder 7B（日常用）\n- 云端：Qwen3.5-Plus（复杂任务）\n- 备用：Kimi（长文档）\n\n这样搭配，一个月能省好几百！💰\n\n🤔 你用什么模型？评论区聊聊！\n\n👉 下期：故障排查 - 常见问题解决\n\n#OpenClaw #大模型 #AI工具 #效率工具 #技术分享 #程序员日常 #生产力工具 #模型对比 #省钱攻略 #AI 助理",
+  "tags": ["#OpenClaw", "#大模型", "#AI 工具", "#效率工具", "#技术分享", "#程序员日常", "#生产力工具", "#模型对比", "#省钱攻略", "#AI 助理"],
+  "collection": "openclaw",
+  "status": "draft",
+  "publishDate": "2026-03-13",
+  "publishTime": "09:00",
+  "contentLength": 761,
+  "coverImage": null,
+  "notes": "模型对比主题，强调性价比和实用建议"
+}

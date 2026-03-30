@@ -1,0 +1,8 @@
+{
+  "day": 2,
+  "title": "OpenClaw 模型切换秘籍⚡ 5 种模型对比",
+  "content": "AI 模型太多不知道怎么选？OpenClaw 一键切换，5 款热门模型实测对比！\n\n---\n\n🧠 为什么要切换模型？\n\n不同场景用不同模型，省钱又高效：\n- 查天气/简单问答 → 用快速模型\n- 写代码/分析数据 → 用聪明模型\n- 处理敏感数据 → 用本地模型\n\n---\n\n📊 5 款热门模型对比\n\n| 模型 | 速度 | 聪明度 | 价格 | 适合场景 |\n|------|------|--------|------|----------|\n| Kimi K2.5 | ⚡⚡⚡ | ⭐⭐⭐⭐ | 免费$5 | 日常问答、搜索 |\n| Qwen3.5+ | ⚡⚡ | ⭐⭐⭐⭐⭐ | 中等 | 复杂任务、代码 |\n| Qwen3 32B | ⚡⚡⚡ | ⭐⭐⭐⭐ | 便宜 | 平衡性价比 |\n| Ollama 7B | ⚡⚡⚡⚡ | ⭐⭐⭐ | 免费 | 本地离线、隐私 |\n| MiniMax | ⚡⚡ | ⭐⭐⭐⭐ | 便宜 | 中文写作 |\n\n---\n\n🔄 切换方法\n\n**方法 1：命令行**\n```\nopenclaw model kimi\nopenclaw model qwen3.5-plus\nopenclaw model ollama/qwen2.5-coder:7b\n```\n\n**方法 2：配置文件**\n编辑 ~/.openclaw/config.yaml：\n```yaml\ndefault_model: bailian/qwen3.5-plus\n```\n\n**方法 3：对话中切换**\n直接说：\n\"切换到 Kimi 模型\"\n\"用 Qwen3.5 回答这个问题\"\n\n---\n\n💡 我的推荐配置\n\n**日常使用（省钱模式）：**\n```\ndefault_model: moonshot/kimi-k2.5\n```\n\n**工作模式（质量优先）：**\n```\ndefault_model: bailian/qwen3.5-plus\n```\n\n**隐私模式（完全离线）：**\n```\ndefault_model: ollama/qwen2.5-coder:7b\n```\n\n---\n\n🎯 场景建议\n\n- 查资料/搜索 → Kimi（快且免费）\n- 写代码 → Qwen3.5 或 Qwen Coder\n- 写文章 → MiniMax 或 Qwen\n- 处理隐私数据 → Ollama 本地模型\n\n---\n\n💰 省钱技巧\n\n1. 新用户都有免费额度（Kimi $5）\n2. 简单任务用便宜模型\n3. 本地模型完全免费（需要好显卡）\n4. 批量任务用缓存，避免重复调用\n\n---\n\n下一篇：Day 3 定时任务设置⏰\n\n#OpenClaw #AI 模型 #模型切换 #效率工具 #Kimi #Qwen #AI 工具 #省钱技巧 #技术分享 #生产力",
+  "tags": ["#OpenClaw", "#AI 模型", "#模型切换", "#效率工具", "#Kimi", "#Qwen", "#AI 工具", "#省钱技巧", "#技术分享", "#生产力"],
+  "collection": "openclaw",
+  "no_image": true
+}
